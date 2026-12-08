@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>All About Us</title>
+    <meta charset="utf-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+    <style>
+      body {
+        background-image: linear-gradient(red, orange, yellow, green, blue, purple);
+      }
+      h1 {
+        font-family: "Chewy", system-ui;
+        text-align: center;
+        font-size: 70px;
+        color: white;
+        background-color: black;
+        border-radius: 30px;
+        transition: all .5s ease-in-out;
+      }
+      h2 {
+        font-family: "Chewy", system-ui;
+        font-size: 40px;
+      }
+      h1:hover {
+        background-color: white;
+        color: black;
+      }
+      p {
+        font-size: 30px;
+      }
+      .us {
+        display: flex;
+        justify-content: space-around;
+      }
+      .lag, .ps199 {
+        background-color: white;
+        width: 40%;
+        padding: 30px;
+        border: solid;  
+        border-image: linear-gradient(to top, red, orange, yellow, green, blue, purple) 1 / 5px;
+        transition: all 1s ease-in-out;
+      }
+      .lag:hover, .ps199:hover {
+        outline: 10px solid white;
+        transform: scale(120%) rotate(0deg);
+      }
+
+      img {
+        width: 40%;
+        border-radius: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>All About Us</h1>
+
+    <div class="us">
+      <div class="lag">
+        <h2>LaGuardia Student</h2>
+        <p><b>First Name: </b> <br>Jocelyn</p>
+        <p><b>Favorite Subject: </b><br>Web Development</p>
+        <center>
+          <img
+            src="WebDevLogo.png"
+          />
+        </center>
+        <p><b>Favorite Movie: </b><br>Moana</p>
+        <center>
+          <img
+            src="https://lumiere-a.akamaihd.net/v1/images/p_moana_20530_214883e3.jpeg?region=0%2C0%2C540%2C810"
+          />
+        </center>
+        <p><b>Favorite Book: </b><br>The Bad Guys</p>
+        <center>
+          <img src="https://m.media-amazon.com/images/I/91GCdFWzH-L.jpg" />
+        </center>
+      </div>
+      <div class="ps199">
+        <h2>PS 199 Student</h2>
+        <p><b>First Name: </b><br> ****Name**** </p>
+        <p><b>Favorite Subject: </b><br> ****Subject****</p>
+        <center>
+          <img src="" />
+        </center>
+        <p><b>Favorite Movie: </b><br> ****Movie****</p>
+        <center>
+          <img src="" />
+        </center>
+        <p><b>Favorite Book: </b><br> ****Book****</p>
+        <center>
+          <img src="" />
+        </center>
+      </div>
+    </div>
+  </body>
+</html>
